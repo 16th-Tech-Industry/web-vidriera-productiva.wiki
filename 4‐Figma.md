@@ -1,1 +1,1 @@
-[text](url)figma.com/design/M2A0q5C5A4EYEmrgvfGJ3L/Vidriera-productiva?node-id=0-1&t=evDSEWOHn2NAXsLz-1
+figma.com/design/M2A0q5C5A4EYEmrgvfGJ3L/Vidriera-productiva?node-id=0-1&t=evDSEWOHn2NAXsLz-1
