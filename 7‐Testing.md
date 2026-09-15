@@ -1,4 +1,5 @@
-# Plan de Pruebas
+# Verificación y Validación de programas
+## Plan de Pruebas
  
 Documento maestro que contiene la estrategia de pruebas, alcance, criterios de aceptación y entregables del proyecto.
  
