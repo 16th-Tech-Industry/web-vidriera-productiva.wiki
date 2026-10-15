@@ -11,9 +11,10 @@ Evaluación de Accesibilidad:* Auditorías automatizadas y manuales bajo el est�
 #2. Herramientas y Stack Tecnológico *Backend:Pytest, TestClient, FastAPI.
 
 API Testing:Postman v2.1, Newman (con reporteros HTML y JUnit).
-E2E Testing:Playwright con Page Object Model (POM)[cite: 8].
+E2E Testing:Playwright con Page Object Model (POM).
 Accesibilidad: Google Lighthouse y axe-core.
 Gestión y Control:Git, GitHub Actions, Tablero Kanban / Milestones de GitHub.
+
 #3. Matriz de Cobertura y Trazabilidad (Sprint 4) La trazabilidad entre los requerimientos, los casos de prueba manuales de la planilla y las pruebas automatizadas se estructura de la siguiente manera:
 
 *Módulo de Autenticación y Registro (AUT-BE-xx / AUT-API-xx):Validados mediante tests en FastAPI y colecciones de Postman/Newman. *Flujos Críticos E2E (AUT-E2E-01 a AUT-E2E-07):Cubiertos por las suites de Playwright con evidencias de ejecución (reportes, capturas y trazas de fallos). *Accesibilidad (ACC-01 a ACC-05):Auditoría completa de las 13 vistas principales (Landing, Login, Registro, Panel de Usuario, Productos, Eventos y Panel Administrador) logrando el 100% de aprobación en modo claro y oscuro.
