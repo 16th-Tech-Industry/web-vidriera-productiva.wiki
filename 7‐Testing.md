@@ -39,7 +39,8 @@ Gestión y Control:Git, GitHub Actions, Tablero Kanban / Milestones de GitHub.
 
 *Módulo de Autenticación y Registro (AUT-BE-xx / AUT-API-xx):Validados mediante tests en FastAPI y colecciones de Postman/Newman. *Flujos Críticos E2E (AUT-E2E-01 a AUT-E2E-07):Cubiertos por las suites de Playwright con evidencias de ejecución (reportes, capturas y trazas de fallos). *Accesibilidad (ACC-01 a ACC-05):Auditoría completa de las 13 vistas principales (Landing, Login, Registro, Panel de Usuario, Productos, Eventos y Panel Administrador) logrando el 100% de aprobación en modo claro y oscuro.
 
-#4. Responsables del Equipo ("16th Tech Industry") *Bautista Bustos:Project Manager & Backend Dev. *Franco Ávila:UI/UX Designer & Frontend Dev. *Valentín Juárez:QA Tester & Frontend Dev. *Heyme Coraspe Bueno: DBA. *Guillermo Giraudo:DevOps & Cloud Engineer. *Luciano Cañas:Fullstack Dev & Documenter. 
+#4. Responsables del Equipo ("16th Tech Industry") *Bautista Bustos:Project Manager & Backend Dev. *Franco Ávila:UI/UX Designer & Frontend Dev. *Valentín Juárez:QA Tester & Frontend Dev. *Heyme Coraspe Bueno: DBA. *Guillermo Giraudo:DevOps & Cloud Engineer. *Luciano Cañas:Fullstack Dev & Documenter.
+
 ---
  
 **Última actualización:** 10/09/2026  
