@@ -43,6 +43,9 @@ Gestión y Control:Git, GitHub Actions, Tablero Kanban / Milestones de GitHub.
 #4. Responsables del Equipo ("16th Tech Industry") Bautista Bustos:Project Manager & Backend Dev. Franco Ávila:UI/UX Designer & Frontend Dev. Valentín Juárez:QA Tester & Frontend Dev. *Heyme Coraspe Bueno: DBA. Guillermo Giraudo:DevOps & Cloud Engineer. Luciano Cañas:Fullstack Dev & Documenter.
 
 ---
- 
+## Informe de Accesibilidad Web
+https://docs.google.com/document/d/1ditkJjIOnZHQCSuuR187Fb-udCHzoBONsoMchk3E_uc/edit?tab=t.0 
+
+
 *Última actualización:10/09/2026  
 *Proyecto:Córdoba Vidriera Productiva
