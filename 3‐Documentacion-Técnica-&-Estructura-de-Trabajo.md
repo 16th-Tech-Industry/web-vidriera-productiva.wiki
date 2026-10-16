@@ -75,3 +75,6 @@ Formato: tipo/modulo-descripcion-corta (todo en minúsculas y separado por guion
 * **Factory Method (Creacional):** Creación dinámica y modular de reportes administrativos en formatos PDF o Excel.
 * **Facade & Adapter (Estructural):** Interfaz unificada para el consumo de endpoints en dashboards y traducción de coordenadas externas a la estructura relacional local (ZONAS / DEPARTAMENTOS).
 * **Observer & Strategy (Comportamiento):** Manejo de la reactividad del cliente ante eventos de interfaz y encapsulamiento modular de las reglas de validación de archivos (imágenes/PDFs).
+
+## Informe_Avance_Proyecto_Sprint_4
+https://docs.google.com/document/d/1n6we8NyHipTo9mkgYM7Pdub9kusfDyG5/edit?usp=sharing&ouid=113635300833762174111&rtpof=true&sd=true
