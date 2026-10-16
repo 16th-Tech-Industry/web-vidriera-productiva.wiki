@@ -26,3 +26,6 @@
 
 ## Informe de Accesibilidad Web
 https://docs.google.com/document/d/1ditkJjIOnZHQCSuuR187Fb-udCHzoBONsoMchk3E_uc/edit?tab=t.0 
+
+## Informe de Diseño UX/UI y Evaluación de Usabilidad
+https://docs.google.com/document/d/13DbnoATsc1k3rJer4ux9_RsxaAikprZ5fwib5SQtMyc/edit?usp=sharing
