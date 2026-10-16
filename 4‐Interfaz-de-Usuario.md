@@ -23,3 +23,6 @@
    * Panel de control con métricas generales y grilla interactiva de estados (*Nuevos, Pendientes, Registrados, Rechazados*).
    * Visor de validación humana para documentación legal y activos fotográficos.
    * Filtros dinámicos por departamento, localidad y rubro comercial.
+
+## Informe de Accesibilidad Web
+https://docs.google.com/document/d/1ditkJjIOnZHQCSuuR187Fb-udCHzoBONsoMchk3E_uc/edit?tab=t.0 
