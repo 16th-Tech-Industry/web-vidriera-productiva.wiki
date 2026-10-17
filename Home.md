@@ -10,7 +10,7 @@ Bienvenido a la Wiki oficial del proyecto **Digitalización y Gestión Integral 
 | :--- | :--- | :---: |
 | 📋 **Product Backlog** | Gestión de Historias de Usuario, Sprints y tareas | [Abrir Backlog](https://github.com/orgs/16th-Tech-Industry/projects) |
 | 🎨 **Diseño en Figma** | Wireframes, User Flows y Prototipos interactivos | [Abrir Figma](https://www.figma.com) |
-| ⚙️ **Plan de Gestión de la Configuración** | Versionado SemVer, Monorepo y Líneas Base | [[6-Plan de Gestión de la Configuración...]] |
+| ⚙️ **Plan de Gestión de la Configuración** | Versionado SemVer, Monorepo y Líneas Base | [6-Plan de Gestión de la Configuración](https://github.com/16th-Tech-Industry/web-vidriera-productiva/wiki/6%E2%80%90Plan-de-Gesti%C3%B3n-de-la-Configuraci%C3%B3n-(PGC) |
 | 🌿 **Estructura de Trabajo y Git** | Flujo Feature Branching, Commits y PRs | [3 Documentacion](https://github.com/16th-Tech-Industry/web-vidriera-productiva/wiki/3%E2%80%90Documentacion-T%C3%A9cnica-&-Estructura-de-Trabajo) |
 
 *(Nota: actualizá los enlaces directos o nombres de página interna entre corchetes dobles `[[...]]` según los links de tu equipo).*
