@@ -46,6 +46,9 @@ Gestión y Control:Git, GitHub Actions, Tablero Kanban / Milestones de GitHub.
 ## Informe de Accesibilidad Web
 https://docs.google.com/document/d/1ditkJjIOnZHQCSuuR187Fb-udCHzoBONsoMchk3E_uc/edit?tab=t.0 
 
+## Poster
+https://drive.google.com/file/d/15SB-6w_GuCq6PEv3t8spC4EbgseKQ1Xe/view?usp=sharing 
+
 
 *Última actualización:10/09/2026  
 *Proyecto:Córdoba Vidriera Productiva
