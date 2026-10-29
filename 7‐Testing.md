@@ -49,6 +49,9 @@ https://docs.google.com/document/d/1ditkJjIOnZHQCSuuR187Fb-udCHzoBONsoMchk3E_uc/
 ## Poster
 https://drive.google.com/file/d/15SB-6w_GuCq6PEv3t8spC4EbgseKQ1Xe/view?usp=sharing 
 
+## Proyecto ABP
+https://docs.google.com/document/d/1QlMPCe1dS7FuJoVE27XVc7sqBAmNTN0y/edit?usp=sharing&ouid=117368072453478349062&rtpof=true&sd=true
+
 
 *Última actualización:10/09/2026  
 *Proyecto:Córdoba Vidriera Productiva
